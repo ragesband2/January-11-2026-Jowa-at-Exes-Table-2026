@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+<meta charset="UTF-8">
+<title>Jowa at Exes Table 2026</title>
+
+<style>
+body{
+    margin:0;
+    padding:20px;
+    font-family: Arial, sans-serif;
+    background:#0a0a0a;
+    color:#fff;
+}
+h1,h2,h3,p,td,th{
+    cursor:pointer;
+}
+.container{
+    max-width:1200px;
+    margin:auto;
+}
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+th,td{
+    border:1px solid #444;
+    padding:10px;
+    text-align:center;
+}
+th{
+    background:#222;
+}
+.click{
+    color:#00ffff;
+    text-decoration:underline;
+}
+.images{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:30px;
+}
+.images img{
+    width:220px;
+    height:220px;
+    object-fit:cover;
+    border-radius:15px;
+    animation:hueGlow 2s ease-in-out infinite alternate;
+}
+@keyframes hueGlow{
+    0%{
+        filter:hue-rotate(0deg) saturate(100%);
+        box-shadow:0 0 15px magenta;
+    }
+    100%{
+        filter:hue-rotate(180deg) saturate(200%);
+        box-shadow:0 0 30px cyan;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1 class="click" onclick="male(this.innerText)">
+JOWA AT EXES COMPUTATION – 2026
+</h1>
+
+<p class="click" onclick="female(this.innerText)">
+Ito ay isang talaan ng iyong mga dating relasyon at kasalukuyang jowas
+mula nursery hanggang trabaho.
+</p>
+
+<h2 class="click" onclick="female(this.innerText)">
+A. Mga Dating Relasyon (Exes)
+</h2>
+
+<p class="click" onclick="male(this.innerText)">
+Nursery hanggang College: 15 exes kada baitang.
+Shifted College: 240 hanggang 300.
+Age 26 hanggang 29 trabaho: pataas na exes.
+Kabuuang exes bago bawasan: 1,210.
+</p>
+
+<h2 class="click" onclick="female(this.innerText)">
+B. Mga Jowas
+</h2>
+
+<p class="click" onclick="male(this.innerText)">
+Trabaho age 26 hanggang 30.
+May 3 month rule na 90 jowas at bagong taon na 365 jowas.
+Kabuuang jowas: 455.
+</p>
+
+<h2 class="click" onclick="female(this.innerText)">
+C. Pagbabawas at Pagdagdag
+</h2>
+
+<p class="click" onclick="male(this.innerText)">
+345 exes ang iniwan.
+260 ang bumalik.
+Net effect: minus 85.
+</p>
+
+<h2 class="click" onclick="female(this.innerText)">
+D. Final Resulta
+</h2>
+
+<p class="click" onclick="male(this.innerText)">
+Kabuuang Jowas: 605.
+Kabuuang Exes: 1,125.
+Kabuuang lahat: 1,730.
+</p>
+
+<h2 class="click" onclick="female(this.innerText)">
+E. Pinakamataas
+</h2>
+
+<p class="click" onclick="male(this.innerText)">
+Pinakamataas na bilang ay 1,210.
+Isang simbolikong tala ng karanasan sa relasyon.
+</p>
+
+<table>
+<tr>
+<th onclick="female(this.innerText)">Kategorya</th>
+<th onclick="female(this.innerText)">Bilang</th>
+<th onclick="female(this.innerText)">Taon</th>
+</tr>
+<tr>
+<td onclick="male(this.innerText)">Exes</td>
+<td onclick="male(this.innerText)">1,125</td>
+<td onclick="male(this.innerText)">2026</td>
+</tr>
+<tr>
+<td onclick="male(this.innerText)">Jowas</td>
+<td onclick="male(this.innerText)">605</td>
+<td onclick="male(this.innerText)">2026</td>
+</tr>
+<tr>
+<td onclick="male(this.innerText)">Kabuuan</td>
+<td onclick="male(this.innerText)">1,730</td>
+<td onclick="male(this.innerText)">2026</td>
+</tr>
+</table>
+
+<div class="images">
+<img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e">
+<img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330">
+</div>
+
+</div>
+
+<script>
+function male(text){
+    let u = new SpeechSynthesisUtterance(text);
+    u.lang="tl-PH";
+    let v = speechSynthesis.getVoices();
+    u.voice = v.find(x=>x.name.toLowerCase().includes("male")) || v[0];
+    speechSynthesis.speak(u);
+}
+function female(text){
+    let u = new SpeechSynthesisUtterance(text);
+    u.lang="tl-PH";
+    let v = speechSynthesis.getVoices();
+    u.voice = v.find(x=>x.name.toLowerCase().includes("female")) || v[1];
+    speechSynthesis.speak(u);
+}
+</script>
+
+</body>
+</html>
